@@ -1,0 +1,16 @@
+﻿<h2>File Upload and Donwload</h2>
+<form asp-action="Upload" asp-controller="File" method="post" enctype="multipart/form-data">
+    <input type="file" name="file" />
+    <button type="submit">Upload</button>
+</form>
+
+@if (ViewBag.Message != null)
+{
+    <p>@ViewBag.Message</p>
+}
+
+<h3>Download Example</h3>
+<form asp-action="Download" asp-controller="File" method="get">
+    <input type="text" name="fileName" placeholder="Enter file name" />
+    <button type="submit">Download</button>
+</form>
